@@ -1,4 +1,4 @@
 set -o vi
 
-source ~/gh/osoriano/.bashrc.d/alias.sh
-source ~/gh/osoriano/.bashrc.d/function.sh
+source ~/code/.bashrc.d/alias.sh
+source ~/code/.bashrc.d/function.sh
